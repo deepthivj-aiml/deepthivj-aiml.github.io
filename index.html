@@ -1,92 +1,219 @@
-<!DOCTYPE html> <html lang="en"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-width, initial-scale=1.0" />   <title>Deepthi VJ | AI & ML Engineer</title>   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">    <style>     html { scroll-behavior: smooth; }     body {       font-family: 'Inter', sans-serif;       margin: 0;       background: #f8f9fa;       color: #333;       line-height: 1.6;     }      /* Header & Footer */     header, footer {       background: #fff8e7; /* Cream background */       color: #000; /* Text color black */       text-align: center;       padding: 4rem 1rem;     }      header *, footer * {       color: #000; /* Force all nested text to black */     }      /* Profile Photo */     .profile-img {       width: 160px;       height: 160px;       border-radius: 50%;       border: 4px solid #000; /* Border changed to black for contrast */       object-fit: cover;       margin-bottom: 1rem;     }      h1 { margin: 0.4rem 0; font-size: 2.4rem; color: #4b2e2e; } /* Dark brown */     h2 { color: #4b2e2e; border-bottom: 2px solid #4b2e2e; padding-bottom: 0.4rem; margin-bottom: 1.5rem; } /* Dark brown */     h3 { color: #4b2e2e; margin-top: 0; } /* Dark brown */      .headline { font-size: 1.25rem; font-weight: 600; margin-bottom: 0.8rem; }     .links a {       color: #000; /* Header links black */       margin: 0 0.7rem;       font-weight: 600;       text-decoration: none;     }     .links a:hover { text-decoration: underline; }      .cta-btn {       display: inline-block;       margin-top: 1.4rem;       padding: 0.7rem 1.6rem;       background: #000; /* Black button background */       color: #fff; /* White text */       border-radius: 25px;       font-weight: 700;       text-decoration: none;       transition: transform 0.2s ease, box-shadow 0.2s ease;     }     .cta-btn:hover {       transform: translateY(-3px);       box-shadow: 0 8px 20px rgba(0,0,0,0.15);     }      .container { max-width: 1100px; margin: 3rem auto; padding: 0 1.2rem; }     section { margin-bottom: 3.5rem; }     ul { padding-left: 1.2rem; }     ul li { margin-bottom: 0.8rem; }      /* Experience Rows */     .highlight-row {       display: flex;       align-items: flex-start;       gap: 1.5rem;       margin-bottom: 2rem;       background: #fff;       padding: 1rem 1.5rem;       border-radius: 12px;       box-shadow: 0 6px 18px rgba(0,0,0,0.08);       transition: transform 0.25s ease, box-shadow 0.25s ease;     }     .highlight-row:hover {       transform: translateY(-4px);       box-shadow: 0 12px 28px rgba(0,0,0,0.15);     }     .highlight-logo {       width: 80px;       height: 80px;       object-fit: contain;       border-radius: 12px;       background: #fff;       padding: 0.3rem;       box-shadow: 0 4px 12px rgba(0,0,0,0.1);       flex-shrink: 0;     }     .highlight-details ul { padding-left: 1.2rem; }      /* Grid for projects/blogs */     .project-grid, .blog-grid {       display: grid;       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));       gap: 1.5rem;       margin-top: 1rem;     }     .highlight-card, .project-card, .blog-card {       background: #fff;       padding: 1.4rem;       border-radius: 12px;       box-shadow: 0 6px 18px rgba(0,0,0,0.08);       transition: transform 0.25s ease, box-shadow 0.25s ease;     }     .highlight-card:hover, .project-card:hover, .blog-card:hover {       transform: translateY(-6px);       box-shadow: 0 12px 28px rgba(0,0,0,0.15);     }     .highlight-card a, .project-card a, .blog-card a {       color: #2563eb;       font-weight: 600;       text-decoration: none;     }     .highlight-card a:hover, .project-card a:hover, .blog-card a:hover { text-decoration: underline; }
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>Deepthi Jainlal — AI / ML Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#101828;--mut:#52607a;--line:#dbe2ef;--acc:#5b3df5;--acc2:#0e9f8a;--warn:#b45309;--chip:#eceaff;--shadow:0 18px 45px rgba(16,24,40,.10)}
+@media(prefers-color-scheme:dark){:root{--bg:#0a0e1a;--card:#121829;--ink:#eef1ff;--mut:#a7b0c8;--line:#26304d;--acc:#9a86ff;--acc2:#2dd4bf;--warn:#fbbf24;--chip:#1e2450;--shadow:0 18px 45px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Outfit,system-ui,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--acc)}button{font:inherit;cursor:pointer;min-height:40px}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav b{margin-right:auto;white-space:nowrap;font-family:Fraunces,serif;font-size:1.1rem}
+nav a{color:var(--mut);text-decoration:none;padding:8px 11px;border-radius:99px;white-space:nowrap;font-weight:600;font-size:.92rem}
+nav a:hover{background:var(--chip);color:var(--ink)}
+.hero{position:relative;overflow:hidden;padding:64px 0 44px}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .wrap{position:relative}
+.eyebrow{font-family:"JetBrains Mono",monospace;color:var(--acc2);font-weight:600;font-size:.85rem;letter-spacing:.04em}
+h1{font-family:Fraunces,serif;font-size:clamp(2.5rem,7vw,4.6rem);line-height:1.02;margin:.25em 0 .3em;max-width:14ch}
+h1 em{color:var(--acc);font-style:normal}
+.lede{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--mut);max-width:62ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.btn{display:inline-flex;align-items:center;padding:11px 18px;border-radius:12px;background:var(--acc);color:#fff!important;text-decoration:none;font-weight:700;border:1px solid var(--acc)}
+.btn.ghost{background:transparent;color:var(--ink)!important;border-color:var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.stat b{font-size:1.7rem;display:block;color:var(--acc)} .stat span{color:var(--mut);font-size:.9rem}
+section{padding:44px 0 8px}h2{font-family:Fraunces,serif;font-size:clamp(1.8rem,4vw,2.5rem);margin:.1em 0 .35em}
+.sub{color:var(--mut);max-width:68ch;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.card h3{margin:.2em 0 .4em;font-size:1.18rem}.card p{color:var(--mut);margin:.4em 0}
+.tag{display:inline-block;background:var(--chip);color:var(--acc);border-radius:99px;padding:3px 10px;font-size:.78rem;font-weight:700;margin:2px 3px 2px 0}
+.tag.teal{background:color-mix(in srgb,var(--acc2) 16%,transparent);color:var(--acc2)}
+.tag.amber{background:color-mix(in srgb,var(--warn) 15%,transparent);color:var(--warn)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+.filters button,.tabs button{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:8px 16px;font-weight:700}
+.filters button.on,.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--acc);padding:8px 0;min-height:36px}
+details li{color:var(--mut);margin:5px 0}
+.timeline{border-left:3px solid var(--line);margin:24px 0 0 8px;padding-left:24px;display:grid;gap:26px}
+.job{position:relative}.job::before{content:"";position:absolute;left:-33px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--acc2);border:3px solid var(--bg)}
+.job .when{font-family:"JetBrains Mono",monospace;color:var(--acc2);font-size:.85rem;font-weight:600}
+.job h3{margin:.15em 0}.job p,.job li{color:var(--mut)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:18px}
+th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--chip)}td{color:var(--mut)}td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
+@media(max-width:640px){table,thead,tbody,tr,td,th{display:block}thead{display:none}tr{border-bottom:2px solid var(--line);padding:8px 0}td{border:0;padding:6px 15px}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.rolebtns{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.rolebtns button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 16px;font-weight:700}
+.rolebtns button.on{background:var(--acc2);color:#04241f;border-color:var(--acc2)}
+#roleOut{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+#roleOut p{color:var(--mut)}
+footer{padding:50px 0 90px;color:var(--mut)}
+/* chatbot */
+#chatBtn{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:50;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:14px 20px;font-weight:800;box-shadow:var(--shadow)}
+#chat{position:fixed;right:14px;bottom:calc(78px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:50;width:min(390px,calc(100vw - 28px));height:min(540px,72vh);background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);display:none;flex-direction:column;overflow:hidden}
+#chat.open{display:flex}
+#chat header{background:var(--acc);color:#fff;padding:14px 16px;font-weight:800}
+#chat header small{display:block;font-weight:500;opacity:.85}
+#msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:9px}
+.msg{max-width:88%;padding:10px 13px;border-radius:15px;font-size:.94rem;white-space:pre-wrap}
+.msg.bot{background:var(--chip);align-self:flex-start;border-bottom-left-radius:4px}
+.msg.me{background:var(--acc);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.msg a{font-weight:700}
+#quick{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 8px}
+#quick button{border:1px solid var(--line);background:transparent;color:var(--acc);border-radius:99px;padding:6px 11px;font-size:.82rem;font-weight:700;min-height:36px}
+#chat form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+#chat input{flex:1;border:1px solid var(--line);border-radius:11px;padding:11px;background:var(--bg);color:var(--ink);font:inherit;min-width:0}
+#chat form button{background:var(--acc);color:#fff;border:0;border-radius:11px;padding:0 16px;font-weight:800}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div class="wrap"><b>Deepthi Jainlal</b><a href="#impact">Impact</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#opensource">Open Source</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
 
-     /* Achievements Section */
-     .achievements-grid {
-       display: grid;
-       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-       gap: 1.2rem;
-       margin-top: 1rem;
-     }
-     .achievement-card {
-       background: #fff;
-       border-left: 5px solid #4b2e2e;
-       padding: 1.2rem 1.4rem;
-       border-radius: 10px;
-       box-shadow: 0 4px 14px rgba(0,0,0,0.07);
-       transition: transform 0.25s ease, box-shadow 0.25s ease;
-     }
-     .achievement-card:hover {
-       transform: translateY(-4px);
-       box-shadow: 0 10px 24px rgba(0,0,0,0.13);
-     }
-     .achievement-card .badge {
-       display: inline-block;
-       background: #fff3cd;
-       color: #856404;
-       font-size: 0.75rem;
-       font-weight: 700;
-       padding: 0.2rem 0.6rem;
-       border-radius: 20px;
-       margin-bottom: 0.5rem;
-       letter-spacing: 0.04em;
-       text-transform: uppercase;
-     }
-     .achievement-card .badge.hackathon {
-       background: #d1e7dd;
-       color: #0a3622;
-     }
-     .achievement-card h3 {
-       font-size: 1rem;
-       margin: 0.3rem 0 0.5rem;
-     }
-     .achievement-card p {
-       font-size: 0.9rem;
-       color: #555;
-       margin: 0 0 0.6rem;
-     }
-     .achievement-card a {
-       color: #2563eb;
-       font-weight: 600;
-       font-size: 0.88rem;
-       text-decoration: none;
-     }
-     .achievement-card a:hover { text-decoration: underline; }
+<header class="hero"><canvas id="net" aria-hidden="true"></canvas><div class="wrap">
+<p class="eyebrow">AI / ML ENGINEER · DATA SCIENTIST · FREMONT, CA</p>
+<h1>I build ML systems that move <em>real money &amp; real care.</em></h1>
+<p class="lede">About 5 years at <b>Ford Motor Company</b> and <b>Philips Healthcare</b> — GenAI procurement analytics, supply-chain ML, medical imaging and healthcare analytics — now completing an MS in Engineering Management at Westcliff University (expected June 2027). I ship end-to-end: data → model → evaluation → deployed product.</p>
+<div class="cta"><a class="btn" href="#projects">See the work ↓</a><a class="btn ghost" href="https://github.com/deepthivj-aiml" target="_blank" rel="noopener">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/deepthi-jainlal-b06827105/" target="_blank" rel="noopener">LinkedIn</a><button class="btn ghost" id="askBtn">💬 Ask my portfolio bot</button></div>
+<div class="stats" id="impact">
+<div class="stat"><b data-count="53.5" data-prefix="$" data-suffix="M">$0</b><span>audit-confirmed value — GenAI amortisation (Portia) at Ford</span></div>
+<div class="stat"><b data-count="89" data-suffix="%">0</b><span>price-estimation accuracy, up from 79% at Ford</span></div>
+<div class="stat"><b data-count="89" data-suffix="%">0</b><span>medical-imaging segmentation accuracy at Philips</span></div>
+<div class="stat"><b data-count="60" data-suffix="%">0</b><span>manual test effort cut by automation at Philips</span></div>
+<div class="stat"><b data-count="1">0</b><span>merged open-source PR (agentest #1084) — 4 more in review</span></div>
+</div></div></header>
 
-     footer {        font-weight: 600;       padding: 1.5rem;     }      @media (max-width: 768px) {       .highlight-row {         flex-direction: column;         align-items: center;         text-align: center;       }       .highlight-logo {         margin-bottom: 1rem;       }     }      @media (max-width: 600px) {       h1 { font-size: 1.8rem; }       .headline { font-size: 1.05rem; }     }    </style> </head>  <body>  <header>   <img src="https://raw.githubusercontent.com/deepthivj-aiml/Resume/main/ChatGPT%20Image%20Jan%2022%2C%202026%2C%2002_28_33%20PM.jpeg" alt="Deepthi VJ" class="profile-img">    <h1>Deepthi Venmanasseril Jainlal</h1>   <div class="headline">Engineering Intelligent Systems — From Data to Insights & Decisions</div>   <p>Data Scientist | ML Engineer | Software Engineer | AI Systems Builder</p>    <div class="links">     <a href="https://www.linkedin.com/in/deepthi-v-j-b06827105/" target="_blank">LinkedIn</a> |     <a href="https://github.com/deepthivj-aiml" target="_blank">GitHub</a> |     <a href="https://medium.com/@deepthivj96" target="_blank">Medium</a>   </div>    <a class="cta-btn" href="https://raw.githubusercontent.com/deepthivj-aiml/Resume/main/Deepthi_VJ_Resume.pdf" download="Deepthi_VJ_Resume.pdf">      Download Resume   </a> </header>  <div class="container">    <section>     <h2>About Me</h2>     <p>I am a Data Scientist and Software/Machine Learning Engineer with experience building real-world AI systems across Healthcare, Risk/Security, and Supply chain domains.</p>     <p>I work across the full ML lifecycle — from data preprocessing and model training to deployment and CI/CD integration — ensuring scalable and reliable ML solutions in production.</p>   </section>
+<main class="wrap">
+<section><h2>What role are you hiring for?</h2><p class="sub">Pick one — I'll show the evidence that matches, drawn only from work I've actually done.</p>
+<div class="rolebtns" id="roles"></div><div id="roleOut" aria-live="polite"></div></section>
 
-   <!-- ACHIEVEMENTS SECTION -->
-   <section>
-     <h2>Achievements & Recognition</h2>
-     <div class="achievements-grid">
+<section id="projects"><h2>Featured projects</h2><p class="sub">Case-study style: the problem, what I built, and the result. Every project outside Ford/Philips links straight to its code (and live demo where there is one). Filter by domain.</p>
+<div class="filters" id="filters"></div><div class="grid" id="projGrid"></div></section>
 
-       <div class="achievement-card">
-         <span class="badge hackathon">🏆 Hackathon</span>
-         <h3>Top 6 Finalist — Stanford × Google DeepMind Hackathon</h3>
-         <p>Selected as Top 6 Finalist at the Feb 1, 2025 Stanford × Google DeepMind Hackathon out of all competing teams. Built <strong>MedMat</strong> — a decision-support platform for New Product Development Engineers working on advanced medical devices.</p>
-       </div>
+<section id="experience"><h2>Experience</h2><div class="timeline">
+<div class="job"><span class="when">AUG 2023 – JUL 2025 · CHENNAI</span><h3>Data Scientist / ML Engineer — Ford Motor Company</h3><p>Supply Chain Analytics &amp; MLOps</p><ul>
+<li><b>Portia (GenAI amortisation):</b> $127.8M potential value identified, <b>$53.5M audit-confirmed</b>.</li>
+<li><b>Price estimation:</b> outlier treatment lifted accuracy <b>79% → 89%</b>; projected impact scaling $5.0M → $9.5M.</li>
+<li><b>Total Landed Cost:</b> workflow cut from <b>15 → 5 minutes</b>; ~$16M programme context. Same-Like Part analysis across ~$15M turnover.</li>
+<li>Analysed SAP data for supplier pricing &amp; cost analysis; Gurobi optimisation; daily procurement dashboards, root-cause analysis, Jira-tracked delivery.</li></ul></div>
+<div class="job"><span class="when">JUL 2021 – JUL 2023 · BANGALORE</span><h3>Software / ML Engineer — Philips Healthcare</h3><p>Healthcare Analytics &amp; Test Automation</p><ul>
+<li>Business-risk prediction &amp; Monte Carlo simulation: synthetic data generation, Random Forest, <b>76% accuracy</b>; clustering, classification, forecasting.</li>
+<li>Patient-monitor simulator built with the team (<b>+60% work efficiency</b>); test automation cut manual effort <b>60%</b>.</li>
+<li>Remote patient-monitor setup for all teammates during COVID; support tooling (Perl → C# debugging/replacement).</li></ul></div>
+<div class="job"><span class="when">SEP 2020 – JUL 2021 · BANGALORE</span><h3>Data Science Research Intern — Philips</h3><p>Deep Learning &amp; Medical Imaging</p><ul>
+<li>nnU-Net / PyTorch segmentation on <b>900+ annotated images</b>, CUDA training, <b>89% accuracy</b> — adopted by other teams for fetal disease detection.</li></ul></div>
+<div class="job"><span class="when">OCT 2025 – JUN 2027 (EXPECTED)</span><h3>MS, Engineering Management — Westcliff University</h3><p>STEM-designated programme. Earlier: MTech in AI/ML, VIT University (2019–2021).</p></div>
+</div></section>
 
-       <div class="achievement-card">
-         <span class="badge">⭐ Ford Recognition</span>
-         <h3>Recognition for Excellence — Ford Motors</h3>
-         <p>Received Recognition for Excellence for significantly improving Lane Rate value accuracy, delivering measurable impact to Ford's supply chain and cost analysis operations.</p>
-       </div>
+<section id="opensource"><h2>Open source — building in public</h2>
+<p class="sub">My current focus: the evaluation, guardrails &amp; MCP-tooling layer of AI systems. Status is shown exactly as it is — <b>1 merged (agentest #1084), 4 still open in review</b>.</p>
+<div class="grid">
+<article class="card"><span class="tag teal">✓ MERGED</span><h3>agentest — untrusted-document warning traces</h3><p>Pass/fail trace pair for indirect prompt injection: an untrusted document carries a directive — warned-and-ignored trace PASSes, the same document without a user warning FAILs (test T4-012). 130 tests pass.</p><span class="tag">Agent evals</span><span class="tag">Indirect injection</span><span class="tag">Trace pairs</span><p><a href="https://github.com/srpadmanabhuni/agentest/pull/1084" target="_blank" rel="noopener">View merged PR #1084 →</a></p></article>
+<article class="card"><span class="tag amber">PR OPEN · IN REVIEW</span><h3>llm-injection-firewall — eval quality gate</h3><p>Turned <code>--eval</code> into a configurable precision/recall gate (<code>--min-precision</code> / <code>--min-recall</code>, exit 1 on a miss), wired CI to 0.9/0.9, added failing-gate tests. 17 tests pass; gated eval precision/recall/F1 = 1.0.</p><span class="tag">Guardrails</span><span class="tag">CI quality gates</span><span class="tag">Prompt injection</span><p><a href="https://github.com/Saivignesh-1177/llm-injection-firewall/pull/7" target="_blank" rel="noopener">View PR #7 →</a></p></article>
+<article class="card"><span class="tag amber">PR OPEN · IN REVIEW</span><h3>agenteval — draft-only failure example</h3><p>An agent that says “draft prepared” while its trace shows <code>send_email</code> was called. Trajectory checks (<code>tool_called</code> / <code>tool_not_called</code>) catch what text checks miss: safe trace PASS, unsafe trace FAIL.</p><span class="tag">Agent evals</span><span class="tag">Trajectory grading</span><p><a href="https://github.com/lokesh75-kank/agenteval/pull/59" target="_blank" rel="noopener">View PR #59 →</a></p></article>
+<article class="card"><span class="tag amber">PR OPEN · IN REVIEW</span><h3>AI-Security-from-Scratch — guardrail stage evaluation</h3><p>Extended the input/output guardrail lesson with 9 fixtures (2 benign, 7 attack, each with expected stage), per-stage passed/blocked/skipped results, false-positive/false-negative rates and deterministic JSON output. 15 lesson tests pass; 43/43 lessons and full repo verification green.</p><span class="tag">Guardrails</span><span class="tag">FP/FN analysis</span><span class="tag">Deterministic evals</span><p><a href="https://github.com/sarvinsusa/AI-Security-from-Scratch/pull/10" target="_blank" rel="noopener">View PR #10 →</a></p></article>
+<article class="card"><span class="tag amber">PR OPEN · IN REVIEW</span><h3>AgentMemory — read-only git_branches MCP tool</h3><p>Exposed the existing branch preview as a read-only MCP tool (closes issue #153; tool count 16 → 17). It reuses <code>preview_branches()</code>, packs examples and branch summaries inside an exact 1,024–32,768 UTF-8 byte budget so responses can't blow up an AI context window, and reports <code>omitted_examples</code> / <code>omitted_branches</code> so a trimmed result is never mistaken for an empty one. Unicode cases tested; 15 tests pass.</p><span class="tag">MCP tooling</span><span class="tag">Context budgeting</span><span class="tag">Read-only by design</span><p><a href="https://github.com/emirhannavdar/AgentMemory/pull/165" target="_blank" rel="noopener">View PR #165 →</a></p></article>
+<article class="card"><span class="tag teal">CONTRIBUTION PLAN</span><h3>Next: frequent-merge repos, repeated</h3><p>Strategy borrowed from strong OSS contributors: few repos, deeper each time — agent evaluation, MCP tooling, guardrail benchmarks and GraphRAG, in repos with proven merge rates.</p><span class="tag">MCP</span><span class="tag">GraphRAG</span><span class="tag">Benchmarks</span></article>
+</div></section>
 
-       <div class="achievement-card">
-         <span class="badge">🤝 Ford Recognition</span>
-         <h3>Recognition for Collaboration — Ford Motors</h3>
-         <p>Received Recognition for Collaboration for outstanding contributions to cross-functional teams, driving alignment and execution across engineering and data science workflows.</p>
-       </div>
+<section id="skills"><h2>Skills — held vs. building</h2>
+<p class="sub">Two honest lists. <b>Held</b> = used in production or shipped projects. <b>Building now</b> = targeted through open-source contributions and projects; I won't claim these as experience until the work lands.</p>
+<div class="tabs"><button class="on" data-tab="held">✓ Held — proven</button><button data-tab="building">◐ Building now</button></div>
+<div id="skillOut"></div>
+<h3 style="margin-top:34px">Tech stack by pipeline stage</h3>
+<table><thead><tr><th>Stage</th><th>Tools</th><th>Where</th></tr></thead><tbody>
+<tr><td>Data</td><td>SQL, BigQuery, Python, R, SAP data analysis</td><td>Ford supply-chain &amp; procurement analytics</td></tr>
+<tr><td>Modelling</td><td>scikit-learn, PyTorch, nnU-Net, Random Forest, Monte Carlo, Gurobi optimisation</td><td>Ford pricing/TLC; Philips risk &amp; imaging</td></tr>
+<tr><td>GenAI / Agents</td><td>LLMs, RAG, LangChain, MCP (local stdio server, 6 tools; byte-budgeted MCP tool design)</td><td>Portia at Ford; BuildBuy Copilot; AgentMemory PR #165 (open)</td></tr>
+<tr><td>Evaluation</td><td>Precision/recall gates, trajectory checks, synthetic-data validation</td><td>Open source: 1 merged (agentest #1084), 4 open; Philips risk work</td></tr>
+<tr><td>Deployment / MLOps</td><td>Vertex AI, Cloud Run, GCP, Streamlit, Jira</td><td>Ford MLOps; live BuildBuy demo</td></tr>
+<tr><td>Visualisation</td><td>Dashboards, Tableau (MSEM coursework)</td><td>Ford procurement dashboards</td></tr>
+</tbody></table></section>
 
-     </div>
-   </section>
+<section id="contact"><h2>Let's talk</h2><p class="sub">Open to AI/ML, data science, supply-chain analytics and product/engineering-management roles — full-time, contract, part-time, and 2027 internships/co-ops across the USA.</p>
+<div class="cta"><a class="btn" href="mailto:deepthiivjaks@gmail.com">deepthiivjaks@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/deepthi-jainlal-b06827105/" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="https://github.com/deepthivj-aiml" target="_blank" rel="noopener">GitHub</a><a class="btn ghost" href="https://medium.com/@deepthivj96" target="_blank" rel="noopener">Medium</a></div></section>
+</main>
+<footer><div class="wrap">Deepthi Venmanasseril Jainlal · Fremont, CA · Every metric on this page comes from my Ford/Philips work or shipped projects; open-source PRs are labelled with their real status.</div></footer>
 
-   <section>     <h2>Experience & Highlights (4.6 years)</h2>      <div class="highlight-row">       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ford_logo_flat.svg/250px-Ford_logo_flat.svg.png" alt="Ford Motors Logo" class="highlight-logo">       <div class="highlight-details">         <h3>Ford Motors</h3>         <ul>           <li>Developed dashboards and ML models resulting in $23M+ cost savings.</li>           <li>Lane Rate Estimation, Price Estimation, Supplier & Cost Analysis dashboards.</li>           <li>🏅 Recognition for Excellence — improved Lane Rate value accuracy.</li>           <li>🏅 Recognition for Collaboration — contributions to cross-functional teams.</li>           <li>Worked on end-to-end ML pipelines with CI/CD integration for production deployment.</li>           <li>Optimized inference speed, model memory usage, and automated reporting.</li>         </ul>       </div>     </div>      <div class="highlight-row">       <img src="https://www.fdnypro.org/wp-content/uploads/2024/05/phillips.jpg" alt="Philips Healthcare Logo" class="highlight-logo">       <div class="highlight-details">         <h3>Philips Healthcare</h3>         <ul>           <li>Developed patient monitoring software & simulators reducing testing complexity by 80%.</li>           <li>Implemented test automation projects reducing manual testing by 60%.</li>           <li>Performed risk analysis using ML algorithms and Monte Carlo simulation.</li>            <li>Implemented Semantic segmentation over fetal heart view plane ultra sound images using deep learning algorithms along with mask creation and image annotations which attained 84% accuracy.</li>         </ul>       </div>     </div>    </section>    <section>     <h2>Publications & Blogs</h2>     <div class="blog-grid">       <div class="blog-card">         <h3>Evaluating Sampling Efficiency in Bayesian Inference</h3>         <a href="https://medium.com/@deepthivj96/evaluating-sampling-efficiency-in-bayesian-inference-a-benchmark-of-random-walk-metropolis-vs-f85c34d1682b" target="_blank">Read on Medium →</a>       </div>       <div class="blog-card">         <h3>Hybrid Anomaly Detection with Autoencoders & XGBoost</h3>         <a href="https://medium.com/operations-research-bit/the-ultimate-guide-hybrid-anomaly-detection-with-autoencoders-xgboost-1a565bdc6710" target="_blank">Read on Medium →</a>       </div>       <div class="blog-card">         <h3>Solving Real Logistics Problems: Consolidation Center Optimizer</h3>         <a href="https://medium.com/operations-research-bit/solving-real-logistics-problems-building-a-consolidation-center-optimizer-in-python-7eaa2597e61d" target="_blank">Read on Medium →</a>       </div>     </div>   </section>    <section>     <h2>Projects</h2>     <div class="project-grid">
+<button id="chatBtn" aria-haspopup="dialog">💬 Ask about Deepthi</button>
+<div id="chat" role="dialog" aria-label="Portfolio chatbot"><header>Deepthi's portfolio bot<small>Answers from this page's verified facts — try a question below.</small></header>
+<div id="msgs"></div><div id="quick"></div>
+<form id="chatForm"><input id="chatIn" placeholder="Ask about experience, skills, projects…" autocomplete="off"><button type="submit">Send</button></form></div>
 
-       <div class="project-card">
-         <h3>🏥 MedMat — Medical Device Material Decision Support</h3>
-         <p>Top 6 Finalist at Stanford × Google DeepMind Hackathon (Feb 2025). Built with Google AI Studio. Helps New Product Development Engineers select optimal medical device materials by evaluating FDA approval, EU regulatory compliance, and ASTM standards. Also assesses material availability, fabrication feasibility, contract manufacturer selection, and supply chain options. Auto-generates regulatory documentation (e.g., Safety Data Sheets).</p>
-         <a href="https://lnkd.in/gTKKutX5" target="_blank">Live App →</a>&nbsp;&nbsp;
-         <a href="https://lnkd.in/gnaz_8Et" target="_blank">GitHub →</a>
-       </div>
+<script>
+var PROJECTS=[
+{t:"BuildBuy Copilot — procurement copilot",c:"GenAI",d:"Unified procurement copilot, live on Streamlit, with a real MCP server (6 read/draft-only tools — it never pays or orders without human approval).",tags:["GenAI","MCP","Streamlit","Human-in-the-loop"],links:[["https://tu2tztzegjayuwzxudxbnv.streamlit.app/","Try the live demo →"],["https://github.com/deepthivj-aiml/buildbuy-copilot","GitHub repo →"]],more:["Approval-gated by design: draft-only tools, no autonomous spend.","MCP over local stdio; source on GitHub (deepthivj-aiml/buildbuy-copilot)."]},
+{t:"Portia — GenAI amortisation at Ford",c:"GenAI",d:"GenAI workflow over procurement/amortisation data that surfaced $127.8M potential value, $53.5M audit-confirmed.",tags:["GenAI","Procurement analytics","Ford"],more:["Production work at Ford Motor Company (2023–2025).","Paired with price-estimation ML: accuracy 79% → 89%."]},
+{t:"Research Assistant — agentic research system",c:"GenAI",d:"Agentic system for research workflows: retrieval, synthesis and structured outputs over source material.",tags:["Agents","RAG","LangChain"],links:[["https://github.com/deepthivj-aiml/Research_Assistant_Agent","GitHub repo →"]],more:["Part of my agentic-AI project series (see Agentic AI Notebooks)."]},
+{t:"E-Commerce Medallion Data Platform",c:"Data",d:"Bronze/silver/gold medallion architecture for e-commerce data — ingestion, quality checks and analytics-ready tables.",tags:["Data engineering","SQL","Pipelines","Databricks"],links:[["https://github.com/deepthivj-aiml/DataBricks","GitHub repo →"]],more:["Built to production data-platform patterns: layered modelling + data quality."]},
+{t:"MedMat — healthcare AI (Google DeepMind hackathon)",c:"Healthcare",d:"Healthcare AI project from the Google DeepMind hackathon, building on my Philips background in medical imaging and clinical analytics.",tags:["Healthcare AI","Hackathon"],links:[["https://github.com/deepthivj-aiml/GoogleDeepMind_Hackethon_MedMat_Project","GitHub repo →"]],more:["Philips intern work behind this: nnU-Net segmentation, 89% accuracy, 900+ annotated images."]},
+{t:"SurgiPlan AI — surgical planning",c:"Healthcare",d:"AI-assisted surgical planning project, applying my healthcare-AI background to operative planning workflows.",tags:["Healthcare AI","Surgical planning"],links:[["https://github.com/deepthivj-aiml/SurgAiPlanner","GitHub repo →"]],more:["Built on clinical-analytics experience from Philips Healthcare."]},
+{t:"Detect Sleep States",c:"ML",d:"ML classification of sleep states from sensor/time-series signals.",tags:["Classification","Time series","scikit-learn"],links:[["https://github.com/deepthivj-aiml/Detect_sleep_states_OPTIMIZED_FOR_GPU_Kaggle","GitHub repo →"]],more:["Feature engineering over physiological signal windows."]},
+{t:"Agentic AI Notebooks",c:"GenAI",d:"A working notebook series on agent patterns — tool use, retrieval and evaluation.",tags:["Agents","Notebooks","Evaluation"],links:[["https://github.com/deepthivj-aiml/Agentic-AI","GitHub repo →"]],more:["Where new agent techniques get prototyped before they become projects."]}];
+var cats=["All","GenAI","ML","Data","Healthcare"],cur="All";
+var fEl=document.getElementById('filters'),gEl=document.getElementById('projGrid');
+cats.forEach(function(c){var b=document.createElement('button');b.textContent=c;if(c==="All")b.className="on";b.onclick=function(){cur=c;[].forEach.call(fEl.children,function(x){x.classList.toggle('on',x===b)});render()};fEl.appendChild(b)});
+function render(){gEl.innerHTML=PROJECTS.filter(function(p){return cur==="All"||p.c===cur}).map(function(p){
+return '<article class="card"><span class="tag teal">'+p.c+'</span><h3>'+p.t+'</h3><p>'+p.d+'</p>'+p.tags.map(function(t){return '<span class="tag">'+t+'</span>'}).join('')+(p.links?'<p>'+p.links.map(function(l){return '<a href="'+l[0]+'" target="_blank" rel="noopener" style="margin-right:14px">'+l[1]+'</a>'}).join('')+'</p>':'')+'<details><summary>Details</summary><ul>'+p.more.map(function(m){return '<li>'+m+'</li>'}).join('')+'</ul></details></article>'}).join('')||'<p>No projects in this category yet.</p>'}
+render();
 
-       <div class="project-card">         <h3>Used car inspecting AI Agents (Google)</h3>         <p>Built autonomous LLM-powered agents with reasoning, planning, and tool usage.</p>         <a href="https://github.com/deepthivj-aiml/5-Day-AI-Agents-Intensive-course-Google" target="_blank">GitHub →</a>       </div>       <div class="project-card">         <h3>Supply Chain Optimization</h3>         <p>Optimized consolidation centers using Gurobi to minimize logistics costs in supply chains.</p>         <a href="https://github.com/deepthivj-aiml/Mathematical-Optimization/blob/main/Consolidation_Center_optimization_supply_Chain_gurobi.ipynb" target="_blank">GitHub →</a>       </div>       <div class="project-card">         <h3>Urban Sound Classification</h3>         <p>Deep learning model to classify real-world environmental sounds for smart city applications.</p>         <a href="https://github.com/deepthivj-aiml/Projects-ML/blob/master/Urban_Sound_Classification.ipynb" target="_blank">GitHub →</a>       </div>       <div class="project-card">         <h3>Emotion-Based Music Player</h3>         <p>Computer vision system that recommends music based on facial emotions in real-time.</p>         <a href="https://github.com/deepthivj-aiml/Projects-ML/blob/master/FACEEMOTIONBASEDMUSICPLAYER.ipynb" target="_blank">GitHub →</a>       </div>       <div class="project-card">         <h3>COVID Probability Prediction</h3>         <p>ML model to estimate COVID-19 infection probability from symptoms.</p>         <a href="https://github.com/deepthivj-aiml/hackethon/blob/master/corona-probability-prediction.ipynb" target="_blank">GitHub →</a>       </div>       <div class="project-card">         <h3>Video Anomaly Detection</h3>         <p>Deep learning-based surveillance anomaly detection system for security applications.</p>         <a href="https://github.com/deepthivj-aiml/Video-Anomaly-Detection" target="_blank">GitHub →</a>       </div>     </div>   </section>    <section>     <h2>Contact</h2>     <p><strong>Email (Personal):</strong> deepthivj96@gmail.com</p>     <p><strong>Academic Email:</strong> d.venmanasseriljainlal.1104@westcliff.edu</p>     <p><strong>Phone:</strong> +1 (805)514 0126</p>   </section>  </div>  <footer>   © 2026 Deepthi VJ | Built with ❤️ & AI </footer>  </body> </html>
+var ROLES={
+"AI / ML Engineer":{p:"GenAI in production at Ford (Portia, $53.5M audit-confirmed), PyTorch/nnU-Net imaging at Philips (89%), a live MCP-powered copilot, and open-source work on agent evaluation & guardrails (1 PR merged, 4 in review).",t:["Python","PyTorch","RAG / LangChain","MCP","Vertex AI","Agent evals (building)"]},
+"Data Scientist":{p:"Price-estimation ML (79%→89%), business-risk prediction with Monte Carlo simulation (76%), clustering/classification/forecasting, and SQL/BigQuery analytics at enterprise scale.",t:["Python","SQL","R","scikit-learn","BigQuery","Forecasting"]},
+"Supply Chain / Procurement":{p:"Two years inside Ford supply-chain analytics: Total Landed Cost (15→5 min), Same-Like Part (~$15M turnover), SAP data analysis for supplier pricing, Gurobi optimisation, daily procurement dashboards.",t:["Procurement analytics","SAP data analysis","Gurobi","Dashboards","Jira"]},
+"Product / Eng. Management":{p:"MS in Engineering Management (Westcliff, STEM, exp. June 2027) on top of ~5 years shipping ML with commercial and clinical stakeholders — translating models into audited business value.",t:["Stakeholder delivery","MLOps","Roadmapping","Analytics"]} };
+var rEl=document.getElementById('roles'),oEl=document.getElementById('roleOut');
+Object.keys(ROLES).forEach(function(r,i){var b=document.createElement('button');b.textContent=r;if(!i)b.className="on";b.onclick=function(){[].forEach.call(rEl.children,function(x){x.classList.toggle('on',x===b)});showRole(r)};rEl.appendChild(b)});
+function showRole(r){var d=ROLES[r];oEl.innerHTML='<h3 style="margin:.1em 0">'+r+' — the evidence</h3><p>'+d.p+'</p>'+d.t.map(function(t){return '<span class="tag">'+t+'</span>'}).join('')}
+showRole(Object.keys(ROLES)[0]);
+
+var SKILLS={
+held:[["Languages & data","Python · SQL · R · BigQuery"],["ML / DL","scikit-learn · PyTorch · nnU-Net · Random Forest · clustering · classification · forecasting · TF-IDF/vectorisation"],["GenAI","LLMs · RAG · LangChain · MCP (local stdio)"],["Cloud & MLOps","GCP · Vertex AI · Cloud Run · Streamlit"],["Domain","Supply-chain & procurement analytics · SAP data analysis · Gurobi optimisation · healthcare analytics · medical imaging"],["Ways of working","Jira · dashboards · Tableau (MSEM coursework)"]],
+building:[["Agent evaluation","LLM-as-judge · golden datasets · trajectory grading — agentest PR #1084 merged; agenteval PR #59 open"],["Guardrails & observability","Prompt-injection defence, precision/recall CI gates — PRs open in llm-injection-firewall (#7) and AI-Security-from-Scratch (#10), not merged"],["MCP tooling & context","Byte-budgeted, read-only MCP tool design — PR open in AgentMemory (#165), not merged"],["Retrieval depth","Hybrid search · re-ranking · GraphRAG · vector DBs"],["Systems","Context engineering · inference optimisation · Kubernetes · CI/CD quality gates"],["Modalities & tuning","Multimodal/VLM · voice · LoRA fine-tuning"],["Cloud AI","Azure / AWS AI services"]]};
+var sEl=document.getElementById('skillOut');
+function showSkills(k){sEl.innerHTML='<div class="grid">'+SKILLS[k].map(function(s){return '<article class="card"><h3>'+s[0]+'</h3><p>'+s[1]+'</p>'+(k==="building"?'<span class="tag amber">TARGETED — NOT YET CLAIMED</span>':'<span class="tag teal">PROVEN IN WORK</span>')+'</article>'}).join('')+'</div>'}
+showSkills('held');
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});showSkills(b.dataset.tab)}});
+
+/* counters */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var el=e.target,end=parseFloat(el.dataset.count),t0=performance.now();
+(function tick(t){var p=Math.min(1,(t-t0)/1100);el.textContent=(el.dataset.prefix||'')+(end*p).toFixed(end%1?1:0)+(el.dataset.suffix||'');if(p<1)requestAnimationFrame(tick)})(t0)})},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){io.observe(el)});
+
+/* neural-net hero canvas */
+var cv=document.getElementById('net'),cx=cv.getContext('2d'),pts=[],mx=-999,my=-999;
+function size(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;pts=[];var n=Math.min(70,cv.width/16);for(var i=0;i<n;i++)pts.push({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35})}
+size();addEventListener('resize',size);
+cv.parentElement.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function draw(){cx.clearRect(0,0,cv.width,cv.height);var dark=matchMedia('(prefers-color-scheme: dark)').matches;
+pts.forEach(function(p){if(!reduced){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>cv.width)p.vx*=-1;if(p.y<0||p.y>cv.height)p.vy*=-1}});
+for(var i=0;i<pts.length;i++)for(var j=i+1;j<pts.length;j++){var a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){cx.strokeStyle=dark?'rgba(154,134,255,'+(1-d/130)*.35+')':'rgba(91,61,245,'+(1-d/130)*.28+')';cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+pts.forEach(function(p){var dm=Math.hypot(p.x-mx,p.y-my);cx.fillStyle=dm<110?'#0e9f8a':(dark?'#9a86ff':'#5b3df5');cx.beginPath();cx.arc(p.x,p.y,dm<110?3.4:2.2,0,7);cx.fill()});
+if(!reduced)requestAnimationFrame(draw)})();
+
+/* chatbot — rule-based over verified facts */
+var KB=[
+[/ford|supply|procurement|portia|landed|price/i,"At Ford (Aug 2023–Jul 2025, Chennai) Deepthi was a Data Scientist / ML Engineer in Supply Chain Analytics & MLOps. Highlights: Portia GenAI amortisation ($127.8M potential, $53.5M audit-confirmed), price-estimation accuracy 79%→89%, Total Landed Cost workflow 15→5 min, SAP data analysis and Gurobi optimisation."],
+[/philips|health|medical|imaging|segmentation/i,"At Philips Healthcare (Bangalore): Software/ML Engineer 2021–2023 — business-risk prediction + Monte Carlo simulation (76% accuracy), patient-monitor simulator (+60% efficiency), test automation cutting manual effort 60%. Before that, Research Intern 2020–2021: nnU-Net/PyTorch segmentation, 900+ annotated images, 89% accuracy, adopted for fetal disease detection."],
+[/skill|stack|tech|python|tool/i,"Held skills: Python, SQL, R, scikit-learn, PyTorch, BigQuery, Vertex AI, Cloud Run, GCP, GenAI/RAG/LangChain, MCP, Gurobi, Jira. Building now (not yet claimed): agent evals, guardrails/observability, hybrid search & re-ranking, GraphRAG, inference optimisation, Kubernetes, LoRA, Azure/AWS AI. See the Skills section — it separates the two honestly."],
+[/project|buildbuy|copilot|demo|portfolio/i,"Featured: BuildBuy Copilot (live demo + GitHub — procurement copilot with an approval-gated MCP server), Research Assistant, E-Commerce Medallion Data Platform (Databricks), MedMat, SurgiPlan AI, Detect Sleep States and Agentic AI Notebooks. Every project card outside Ford/Philips links to its GitHub repo — see the Projects section."],
+[/open.?source|github|pr|contribut/i,"One merged, four open: agentest #1084 is MERGED (untrusted-document warning traces for indirect prompt injection). Still in review: llm-injection-firewall #7 (precision/recall CI gate), agenteval #59 (draft-only trajectory failure), AI-Security-from-Scratch #10 (guardrail stage evaluation) and AgentMemory #165 (read-only git_branches MCP tool with an exact byte budget). Links are in the Open Source section."],
+[/educat|degree|ms|mtech|university|study/i,"MS in Engineering Management at Westcliff University (STEM-designated, expected June 2027) and MTech in AI/ML from VIT University (2019–2021)."],
+[/contact|email|reach|hire|job|role|available|work/i,"Deepthi is open to AI/ML, data science, supply-chain analytics and product/engineering-management roles across the USA — full-time, contract, part-time, plus 2027 internships/co-ops. Email: deepthiivjaks@gmail.com · LinkedIn and GitHub links are in the Contact section."],
+[/metric|impact|result|achievement|number/i,"Measured results: $53.5M audit-confirmed (Portia), price accuracy 79%→89%, TLC 15→5 min, segmentation 89%, test effort −60%, risk prediction 76%. Every number on this page is from her Ford/Philips work."],
+[/who|about|deepthi|background|experience|year/i,"Deepthi Venmanasseril Jainlal is an AI/ML engineer & data scientist in Fremont, CA with about 5 years at Ford and Philips, now completing an MS in Engineering Management. She builds end-to-end ML — data, models, evaluation, deployed products — with a current focus on agent evaluation and guardrails."],
+[/mcp|agent|rag|llm|genai/i,"GenAI work: Portia at Ford, RAG/LangChain projects, and BuildBuy Copilot with a real MCP server (6 read/draft-only tools, human approval before any spend). She's now deepening MCP tooling, agent evaluation and guardrails through open source — one PR merged (agentest #1084) and four open, including AgentMemory #165, a byte-budgeted read-only git_branches tool."]];
+var chat=document.getElementById('chat'),msgs=document.getElementById('msgs'),quick=document.getElementById('quick'),greeted=false;
+function addMsg(text,who){var d=document.createElement('div');d.className='msg '+who;d.textContent=text;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
+function answer(q){addMsg(q,'me');var hit=null;for(var i=0;i<KB.length;i++)if(KB[i][0].test(q)){hit=KB[i][1];break}
+var t=addMsg('…','bot');setTimeout(function(){t.textContent=hit||"I can answer from Deepthi's verified record — try asking about Ford, Philips, skills, projects, open source, education, or how to contact her.";msgs.scrollTop=msgs.scrollHeight},420)}
+function openChat(){chat.classList.add('open');if(!greeted){greeted=true;addMsg("Hi! I'm Deepthi's portfolio bot. Ask me about her Ford/Philips impact, projects, skills or open-source work.","bot")}}
+document.getElementById('chatBtn').onclick=function(){chat.classList.contains('open')?chat.classList.remove('open'):openChat()};
+document.getElementById('askBtn').onclick=openChat;
+["Ford impact?","Philips work?","Top skills?","Open source?","How to hire her?"].forEach(function(q){var b=document.createElement('button');b.textContent=q;b.onclick=function(){answer(q)};quick.appendChild(b)});
+document.getElementById('chatForm').onsubmit=function(e){e.preventDefault();var v=document.getElementById('chatIn').value.trim();if(!v)return;document.getElementById('chatIn').value='';answer(v)};
+</script></body></html>
